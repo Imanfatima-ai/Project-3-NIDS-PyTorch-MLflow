@@ -271,6 +271,10 @@ def style_plotly(fig, title=None, colorbar_title=None):
 BASE = Path(__file__).resolve().parent
 ASSETS = BASE / "app" / "assets"
 
+st.write("Assets folder:", ASSETS)
+st.write("Assets folder exists:", ASSETS.exists())
+st.write("Files found:", [f.name for f in ASSETS.glob("*")])
+
 
 class FinalTunedMLP(nn.Module):
     def __init__(self):
