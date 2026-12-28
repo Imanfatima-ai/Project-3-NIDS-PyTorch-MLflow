@@ -269,7 +269,7 @@ def style_plotly(fig, title=None, colorbar_title=None):
 
 
 BASE = Path(__file__).resolve().parent
-ASSETS = BASE/ "assets"
+ASSETS = BASE / "app" / "assets"
 
 
 class FinalTunedMLP(nn.Module):
